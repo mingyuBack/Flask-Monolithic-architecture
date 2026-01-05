@@ -1,0 +1,6 @@
+flask==3.0.0
+oracledb==2.0.1
+pandas
+joblib
+scikit-learn
+python-dotenv

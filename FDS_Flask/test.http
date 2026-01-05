@@ -1,0 +1,12 @@
+### 송금 및 사기 탐지 테스트
+POST http://127.0.0.1:5000/api/transfer
+Content-Type: application/json
+
+{
+  "sender_id": 1,
+  "receiver_id": "999-999-999",
+  "amount": 50000,
+  "type": "TRANSFER",
+  "old_bal": 1000000,
+  "new_bal": 950000
+}
